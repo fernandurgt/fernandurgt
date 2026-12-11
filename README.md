@@ -2,7 +2,7 @@
 
 # Fernando Silva
 
-### Java Backend Engineer · Backend Systems · Performance · Scalability · Reliability
+### Java Backend Engineer · Spring Boot · Python · SQL · PostgreSQL
 
 Building backend systems where **data integrity, transactional consistency and predictable performance** matter — with **Python data pipelines and AI integration** where they add measurable value.
 
@@ -12,7 +12,9 @@ Building backend systems where **data integrity, transactional consistency and p
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-📍 Spain · Open to backend opportunities in Barcelona
+📍 Barcelona, Spain · Open to Junior Java Backend opportunities in Barcelona and the metropolitan area
+
+[LinkedIn](https://www.linkedin.com/in/fernando-silva-83b155a4/) · [GitHub](https://github.com/fernandurgt) · [Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)
 
 </div>
 
@@ -50,7 +52,7 @@ Implemented and verifiable in the repository:
 
 - **Spring Boot REST API** — validation, global error handling, Actuator health checks
 - **PostgreSQL + Flyway** — analytical SQL views with window functions, suppression-aware data model
-- **Idempotent Python ETL** — data-quality reporting and ingestion provenance
+- **Idempotent Python ETL & AI integration** — data-quality reporting, ingestion provenance and AI enrichment with a deterministic local fallback
 - **Performance & reliability** — response caching, per-IP rate limiting, configurable connection pooling
 - **k6 load tests in CI** — 25 virtual users, 17,219 requests, p95 1.44 ms, 0% errors; the first run found and fixed a real query bug
 - **Delivery** — Docker Compose, GitHub Actions CI, secret scanning
@@ -89,6 +91,6 @@ Building **Nexo Finance** as the next step: a transactional backend where correc
 
 **Engineering maturity is measured by decisions you can defend.**
 
-[GitHub](https://github.com/fernandurgt) · [Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)
+[LinkedIn](https://www.linkedin.com/in/fernando-silva-83b155a4/) · [GitHub](https://github.com/fernandurgt) · [Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)
 
 </div>
