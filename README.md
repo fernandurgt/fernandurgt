@@ -4,11 +4,12 @@
 
 ### Java Backend Engineer · Backend Systems · Performance · Scalability · Reliability
 
-Building backend systems where **data integrity, transactional consistency and predictable performance** matter.
+Building backend systems where **data integrity, transactional consistency and predictable performance** matter — with **Python data pipelines and AI integration** where they add measurable value.
 
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 📍 Spain · Open to backend opportunities in Barcelona
@@ -66,6 +67,7 @@ Implemented and verifiable in the repository:
 | **Security** | API security, object-level authorization, validation |
 | **Quality** | Automated testing, CI, documented engineering decisions |
 | **Performance** | Caching, load testing, profiling, observability |
+| **Python & AI integration** | ETL pipelines, data enrichment, LLM API integration with deterministic fallbacks |
 
 ## Core technologies
 
@@ -73,6 +75,7 @@ Implemented and verifiable in the repository:
 **Databases** — PostgreSQL · SQL · Relational Data Modeling
 **Software Engineering** — Domain Modeling · Modular Architecture · Transaction Management · Automated Testing · API Security
 **Performance and Reliability** — Caching · Rate Limiting · Load Testing · Idempotency · Concurrency
+**Python & AI Integration** — ETL Pipelines · Data Quality · AI Enrichment · LLM APIs
 
 *Currently learning / planned:* deeper observability (metrics and tracing), performance profiling under sustained load, transactional outbox patterns.
 
