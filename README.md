@@ -1,48 +1,71 @@
+<div align="center">
+
 # Fernando Silva
 
-**Java Backend Engineer | Backend Systems | Performance | Scalability | Reliability**
+### Java Backend Engineer · Backend Systems · Performance · Scalability · Reliability
 
-Backend engineer focused on Java and Spring Boot, building systems where data integrity, transactional consistency and predictable performance matter. Based in Spain, open to opportunities in Barcelona.
+Building backend systems where **data integrity, transactional consistency and predictable performance** matter.
 
-## Professional focus
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-- Backend application architecture with Java 21 and Spring Boot
-- PostgreSQL, relational data modeling and SQL
-- Transactional consistency and financial data integrity
-- Concurrency correctness and idempotent operations
-- API security, including object-level authorization
-- Automated testing, CI and documented engineering decisions
-- Performance engineering, reliability and observability
+📍 Spain · Open to backend opportunities in Barcelona
+
+</div>
+
+---
 
 ## Featured projects
 
-### Nexo Finance Platform — in design and early development
+### Nexo Finance Platform — *in design and early development*
 
-A shared financial-planning platform designed as a backend engineering project. The current v0.1 baseline establishes the product requirements, domain model, architecture decisions, implementation plan and risk register.
+A shared financial-planning platform designed as a backend engineering project. The v0.1 baseline establishes product requirements, domain model, architecture decisions, implementation plan and risk register.
 
-Engineering focus:
+| Engineering focus | Approach |
+|---|---|
+| Architecture | Modular monolith — Java 21, Spring Boot, PostgreSQL (proposed stack) |
+| Financial integrity | Immutable ledger entries with compensating entries, never destructive updates |
+| Consistency | Transactional guarantees and idempotent operations |
+| Concurrency | Correctness under concurrent shared-account access |
+| Security | Object-level authorization for shared financial data |
 
-- Modular monolith architecture (Java 21, Spring Boot, PostgreSQL — proposed stack)
-- Immutable ledger entries with compensating entries instead of destructive updates
-- Transactional consistency and financial data integrity
-- Idempotent operations and concurrency correctness
-- Object-level authorization for shared financial data
+> Status: design baseline complete, implementation in progress. This describes the architecture being built — not a production system.
 
-Status: design baseline complete; implementation in progress. Capabilities above describe the architecture being built, not a production system.
+### [Barcelona Housing Intelligence Platform](https://github.com/fernandurgt/barcelona-housing-intelligence) — *implemented, live demo*
 
-### [Barcelona Housing Intelligence Platform](https://github.com/fernandurgt/barcelona-housing-intelligence)
+Backend and data platform on official Open Data BCN notarial transactions (2024–2025, CC BY 4.0): 10 districts, 73 neighbourhoods, 16,645 known residential transactions in 2025.
 
-A backend and data platform built on official Open Data BCN notarial transaction data (2024–2025, CC BY 4.0), covering 10 districts and 73 neighbourhoods.
+<div align="center">
+
+[![Barcelona Housing Intelligence dashboard](https://raw.githubusercontent.com/fernandurgt/barcelona-housing-intelligence/main/docs/screenshots/dashboard-hero.png)](https://fernandurgt.github.io/barcelona-housing-intelligence/)
+
+**[▶ Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)** · **[Source code](https://github.com/fernandurgt/barcelona-housing-intelligence)**
+
+</div>
 
 Implemented and verifiable in the repository:
 
-- Spring Boot REST API with validation, global error handling and Actuator health checks
-- PostgreSQL schema managed with Flyway, analytical SQL views with window functions
-- Idempotent Python ETL with data-quality reporting and ingestion provenance
-- Response caching, per-IP rate limiting and configurable connection pooling
-- k6 load tests in CI — the first run found and led to fixing a real query bug
-- Docker Compose, GitHub Actions CI and secret scanning
-- [Live dashboard](https://fernandurgt.github.io/barcelona-housing-intelligence/) with documented data caveats
+- **Spring Boot REST API** — validation, global error handling, Actuator health checks
+- **PostgreSQL + Flyway** — analytical SQL views with window functions, suppression-aware data model
+- **Idempotent Python ETL** — data-quality reporting and ingestion provenance
+- **Performance & reliability** — response caching, per-IP rate limiting, configurable connection pooling
+- **k6 load tests in CI** — 25 virtual users, 17,219 requests, p95 1.44 ms, 0% errors; the first run found and fixed a real query bug
+- **Delivery** — Docker Compose, GitHub Actions CI, secret scanning
+
+---
+
+## Professional focus
+
+| Area | Focus |
+|---|---|
+| **Backend architecture** | Java 21, Spring Boot, modular design, REST APIs |
+| **Data** | PostgreSQL, relational modeling, SQL, transaction management |
+| **Correctness** | Idempotency, concurrency, data integrity, domain modeling |
+| **Security** | API security, object-level authorization, validation |
+| **Quality** | Automated testing, CI, documented engineering decisions |
+| **Performance** | Caching, load testing, profiling, observability |
 
 ## Core technologies
 
@@ -51,13 +74,18 @@ Implemented and verifiable in the repository:
 **Software Engineering** — Domain Modeling · Modular Architecture · Transaction Management · Automated Testing · API Security
 **Performance and Reliability** — Caching · Rate Limiting · Load Testing · Idempotency · Concurrency
 
-Currently learning and planned: deeper observability (metrics and tracing), performance profiling under sustained load, and transactional outbox patterns for reliable event publication.
+*Currently learning / planned:* deeper observability (metrics and tracing), performance profiling under sustained load, transactional outbox patterns.
+
+---
 
 ## Current direction
 
-Building Nexo Finance as the next step: a transactional backend where correctness under concurrency, ledger integrity and authorization are the core engineering problems — applying the testing, CI and performance practices already demonstrated in the housing platform.
+Building **Nexo Finance** as the next step: a transactional backend where correctness under concurrency, ledger integrity and authorization are the core engineering problems — applying the testing, CI and performance practices already demonstrated in the housing platform.
 
-## Links
+<div align="center">
 
-- GitHub: [github.com/fernandurgt](https://github.com/fernandurgt)
-- Live demo: [Barcelona Housing Intelligence](https://fernandurgt.github.io/barcelona-housing-intelligence/)
+**Engineering maturity is measured by decisions you can defend.**
+
+[GitHub](https://github.com/fernandurgt) · [Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)
+
+</div>
