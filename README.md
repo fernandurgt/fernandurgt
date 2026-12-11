@@ -1,65 +1,63 @@
-<div align="center">
-
 # Fernando Silva
 
-### Backend Developer · Java & Spring Boot · Python AI Integration · Data Engineer
+**Java Backend Engineer | Backend Systems | Performance | Scalability | Reliability**
 
-Building secure APIs, intelligent integrations and reliable data products.
+Backend engineer focused on Java and Spring Boot, building systems where data integrity, transactional consistency and predictable performance matter. Based in Spain, open to opportunities in Barcelona.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## Professional focus
 
-📍 Spain · Open to opportunities in Barcelona
+- Backend application architecture with Java 21 and Spring Boot
+- PostgreSQL, relational data modeling and SQL
+- Transactional consistency and financial data integrity
+- Concurrency correctness and idempotent operations
+- API security, including object-level authorization
+- Automated testing, CI and documented engineering decisions
+- Performance engineering, reliability and observability
 
-</div>
+## Featured projects
 
----
+### Nexo Finance Platform — in design and early development
 
-## About me
+A shared financial-planning platform designed as a backend engineering project. The current v0.1 baseline establishes the product requirements, domain model, architecture decisions, implementation plan and risk register.
 
-I build backend systems that connect **business logic, data and AI**.
+Engineering focus:
 
-My focus is on clean architecture, secure APIs, well-modelled databases and practical automation — turning raw data and external services into useful, measurable products.
+- Modular monolith architecture (Java 21, Spring Boot, PostgreSQL — proposed stack)
+- Immutable ledger entries with compensating entries instead of destructive updates
+- Transactional consistency and financial data integrity
+- Idempotent operations and concurrency correctness
+- Object-level authorization for shared financial data
 
-## What I build
-
-| Area | Focus |
-|---|---|
-| **Backend** | Java, Spring Boot, REST APIs, authentication, validation and testing |
-| **AI integration** | Python services, LLM APIs, automation and intelligent workflows |
-| **Data engineering** | PostgreSQL, SQL, ETL pipelines, data quality and analytical modelling |
-| **Analytics & BI** | KPI modelling, dashboards and decision-ready reporting |
-| **Interfaces** | Lightweight React front ends for APIs and data products |
-
-## Core stack
-
-**Languages:** Java · Python · SQL · JavaScript
-**Backend:** Spring Boot · Spring Security · JPA/Hibernate · REST
-**Data:** PostgreSQL · ETL · Data Modelling · BI
-**Tools:** Git · GitHub · Docker · Linux · Maven
-**Frontend:** React · HTML · CSS
-
-## Engineering principles
-
-- Security by design, never as an afterthought
-- Clear architecture over unnecessary complexity
-- Data quality and reproducibility from day one
-- Tests and documentation as part of the product
-- Small, measurable deliveries with real user value
-
-## Flagship project
+Status: design baseline complete; implementation in progress. Capabilities above describe the architecture being built, not a production system.
 
 ### [Barcelona Housing Intelligence Platform](https://github.com/fernandurgt/barcelona-housing-intelligence)
 
-A housing intelligence platform for Barcelona combining a **Java/Spring Boot API**, **PostgreSQL analytics**, a **Python ETL/AI enrichment pipeline** and a lightweight **React dashboard** — with Docker, CI, data-quality checks and documented KPIs.
+A backend and data platform built on official Open Data BCN notarial transaction data (2024–2025, CC BY 4.0), covering 10 districts and 73 neighbourhoods.
 
----
+Implemented and verifiable in the repository:
 
-<div align="center">
+- Spring Boot REST API with validation, global error handling and Actuator health checks
+- PostgreSQL schema managed with Flyway, analytical SQL views with window functions
+- Idempotent Python ETL with data-quality reporting and ingestion provenance
+- Response caching, per-IP rate limiting and configurable connection pooling
+- k6 load tests in CI — the first run found and led to fixing a real query bug
+- Docker Compose, GitHub Actions CI and secret scanning
+- [Live dashboard](https://fernandurgt.github.io/barcelona-housing-intelligence/) with documented data caveats
 
-**Let’s build reliable software where backend, data and AI meet.**
+## Core technologies
 
-[GitHub](https://github.com/fernandurgt)
+**Backend Engineering** — Java · Spring Boot · REST APIs
+**Databases** — PostgreSQL · SQL · Relational Data Modeling
+**Software Engineering** — Domain Modeling · Modular Architecture · Transaction Management · Automated Testing · API Security
+**Performance and Reliability** — Caching · Rate Limiting · Load Testing · Idempotency · Concurrency
+
+Currently learning and planned: deeper observability (metrics and tracing), performance profiling under sustained load, and transactional outbox patterns for reliable event publication.
+
+## Current direction
+
+Building Nexo Finance as the next step: a transactional backend where correctness under concurrency, ledger integrity and authorization are the core engineering problems — applying the testing, CI and performance practices already demonstrated in the housing platform.
+
+## Links
+
+- GitHub: [github.com/fernandurgt](https://github.com/fernandurgt)
+- Live demo: [Barcelona Housing Intelligence](https://fernandurgt.github.io/barcelona-housing-intelligence/)
