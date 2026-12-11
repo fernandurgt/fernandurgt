@@ -36,10 +36,10 @@ My focus is on clean architecture, secure APIs, well-modelled databases and prac
 
 ## Core stack
 
-**Languages:** Java · Python · SQL · JavaScript  
-**Backend:** Spring Boot · Spring Security · JPA/Hibernate · REST  
-**Data:** PostgreSQL · ETL · Data Modelling · BI  
-**Tools:** Git · GitHub · Docker · Linux · Maven  
+**Languages:** Java · Python · SQL · JavaScript
+**Backend:** Spring Boot · Spring Security · JPA/Hibernate · REST
+**Data:** PostgreSQL · ETL · Data Modelling · BI
+**Tools:** Git · GitHub · Docker · Linux · Maven
 **Frontend:** React · HTML · CSS
 
 ## Engineering principles
@@ -50,11 +50,11 @@ My focus is on clean architecture, secure APIs, well-modelled databases and prac
 - Tests and documentation as part of the product
 - Small, measurable deliveries with real user value
 
-## Currently building
+## Flagship project
 
-- A production-style **Java/Spring Boot API** backed by PostgreSQL
-- A **Python AI integration** service connected to real business workflows
-- A reproducible **data pipeline and BI dashboard** with documented KPIs
+### [Barcelona Housing Intelligence Platform](https://github.com/fernandurgt/barcelona-housing-intelligence)
+
+A housing intelligence platform for Barcelona combining a **Java/Spring Boot API**, **PostgreSQL analytics**, a **Python ETL/AI enrichment pipeline** and a lightweight **React dashboard** — with Docker, CI, data-quality checks and documented KPIs.
 
 ---
 
@@ -63,5 +63,3 @@ My focus is on clean architecture, secure APIs, well-modelled databases and prac
 **Let’s build reliable software where backend, data and AI meet.**
 
 [GitHub](https://github.com/fernandurgt)
-
-</div>
