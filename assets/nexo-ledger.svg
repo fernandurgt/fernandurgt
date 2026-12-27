@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="NexoFinanti immutable ledger architecture">
+  <rect width="1200" height="675" fill="#101820"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#c99a3c"/>
+  <text x="64" y="86" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" letter-spacing="4" fill="#c99a3c">NEXOFINANTI · FINANCIAL CORE</text>
+  <text x="64" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#f7f0df">Money moves once.</text>
+  <text x="64" y="202" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" fill="#cdbfa4">The ledger remembers every time.</text>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <rect x="64" y="286" width="300" height="116" rx="6" fill="#16222d" stroke="#38506a"/>
+    <text x="92" y="334" fill="#f7f0df">OIDC / JWT</text>
+    <text x="92" y="368" fill="#9fb3c8" font-size="16">client allowlist</text>
+    <path d="M364 344h92" stroke="#c99a3c" stroke-width="3"/>
+    <path d="M442 332l18 12-18 12" fill="none" stroke="#c99a3c" stroke-width="3"/>
+    <rect x="468" y="286" width="300" height="116" rx="6" fill="#16222d" stroke="#38506a"/>
+    <text x="496" y="334" fill="#f7f0df">Spring Boot API</text>
+    <text x="496" y="368" fill="#9fb3c8" font-size="16">idempotency + audit</text>
+    <path d="M768 344h92" stroke="#c99a3c" stroke-width="3"/>
+    <path d="M846 332l18 12-18 12" fill="none" stroke="#c99a3c" stroke-width="3"/>
+    <rect x="872" y="286" width="264" height="116" rx="6" fill="#1d2b1f" stroke="#c99a3c"/>
+    <text x="900" y="334" fill="#f7f0df">Immutable ledger</text>
+    <text x="900" y="368" fill="#cdbfa4" font-size="16">PostgreSQL · Flyway</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d8e2ec">
+    <text x="64" y="486">Atomic transfers</text>
+    <text x="64" y="532">Complete reversals as new records</text>
+    <text x="64" y="578">Derived balances, never destructive updates</text>
+  </g>
+  <g stroke="#c99a3c" stroke-width="2">
+    <path d="M430 478h706"/><path d="M430 524h706"/><path d="M430 570h706"/>
+  </g>
+  <text x="64" y="636" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#8fa6ba">JAVA 21 · SPRING BOOT · POSTGRESQL · FLYWAY · OIDC</text>
+</svg>
