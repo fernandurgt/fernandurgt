@@ -4,93 +4,74 @@
 
 ### Java Backend Engineer · Spring Boot · Python · SQL · PostgreSQL
 
-Building backend systems where **data integrity, transactional consistency and predictable performance** matter — with **Python data pipelines and AI integration** where they add measurable value.
+Backend systems where **data integrity, transactional consistency and measured performance** matter, with Python for data pipelines, automation and AI integration.
 
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+Barcelona, Spain · Open to Junior Java Backend opportunities in Barcelona and the metropolitan area
+
+[LinkedIn](https://www.linkedin.com/in/fernando-silva-83b155a4/) · [Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)
+
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-📍 Barcelona, Spain · Open to Junior Java Backend opportunities in Barcelona and the metropolitan area
-
-[LinkedIn](https://www.linkedin.com/in/fernando-silva-83b155a4/) · [GitHub](https://github.com/fernandurgt) · [Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)
-
 </div>
 
 ---
 
-## Featured projects
+## Featured work
 
-### Nexo Finance Platform — *in design and early development*
+### [Barcelona Housing Intelligence Platform](https://github.com/fernandurgt/barcelona-housing-intelligence) — Java, Spring Boot, PostgreSQL, Python, React
 
-A shared financial-planning platform designed as a backend engineering project. The v0.1 baseline establishes product requirements, domain model, architecture decisions, implementation plan and risk register.
+Housing intelligence on official Open Data BCN notarial transactions (2024–2025, CC BY 4.0): 10 districts, 73 neighbourhoods and 16,645 known residential transactions in 2025. Spring Boot REST API, PostgreSQL analytical views with Flyway, idempotent Python ETL with data-quality reporting and AI enrichment with a deterministic fallback, React dashboard, Docker Compose and GitHub Actions CI.
 
-| Engineering focus | Approach |
-|---|---|
-| Architecture | Modular monolith — Java 21, Spring Boot, PostgreSQL (proposed stack) |
-| Financial integrity | Immutable ledger entries with compensating entries, never destructive updates |
-| Consistency | Transactional guarantees and idempotent operations |
-| Concurrency | Correctness under concurrent shared-account access |
-| Security | Object-level authorization for shared financial data |
+Measured in CI with synthetic seed data: 17,219 requests, p95 1.44 ms, 0% errors at 25 virtual users. **[Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)**
 
-> Status: design baseline complete, implementation in progress. This describes the architecture being built — not a production system.
+### [NexoFinanti](https://github.com/fernandurgt/Nexo-Finanti) — Java 21, Spring Boot, PostgreSQL, Flyway, OIDC
 
-### [Barcelona Housing Intelligence Platform](https://github.com/fernandurgt/barcelona-housing-intelligence) — *implemented, live demo*
+Financial core built around an immutable ledger: accounts, categories, income and expense transactions, atomic internal transfers and complete reversals as immutable records. Idempotency and audit on money-moving writes, derived balances, runtime/migrator role separation and an OIDC/JWT resource server with a client allowlist.
 
-Backend and data platform on official Open Data BCN notarial transactions (2024–2025, CC BY 4.0): 10 districts, 73 neighbourhoods, 16,645 known residential transactions in 2025.
+The executable core lives on `feat/java-financial-core` with a draft pull request against the documentation baseline. It is not a production product yet: no chosen identity provider in the default configuration, no login frontend, EUR only.
 
-<div align="center">
+### [qtdb](https://github.com/fernandurgt/qtdb) — Java 21, Spring Boot, Python, React
 
-[![Barcelona Housing Intelligence dashboard](https://raw.githubusercontent.com/fernandurgt/barcelona-housing-intelligence/main/docs/screenshots/dashboard-hero.png)](https://fernandurgt.github.io/barcelona-housing-intelligence/)
+Data resilience and post-quantum readiness over simulated, clearly labelled data. A read-only Java API serves a Python risk engine: cryptographic inventory with a CycloneDX 1.6 CBOM validated against the schema, Mosca X+Y>Z exposure, FAIR/Monte Carlo risk, and a Polars, PyArrow, DuckDB and Parquet layer with schema validation and an integrity manifest.
 
-**[▶ Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)** · **[Source code](https://github.com/fernandurgt/barcelona-housing-intelligence)**
+Measured locally: 1,000,000 rows processed in 8.913 seconds. 57 Python tests and 6 Java tests, CI green.
 
-</div>
+### [EventPilot](https://github.com/fernandurgt/eventpilot) — Python, FastAPI, SQLAlchemy, PostgreSQL
 
-Implemented and verifiable in the repository:
+Booking pipeline for musicians: inquiry, versioned proposal PDF, confirmation with deposit, and payments, with one confirmed event per date enforced by the database. Idempotent confirmation and payments, transactional outbox with worker and dead-letter, Prometheus metrics, JSON logs and separate liveness/readiness endpoints.
 
-- **Spring Boot REST API** — validation, global error handling, Actuator health checks
-- **PostgreSQL + Flyway** — analytical SQL views with window functions, suppression-aware data model
-- **Idempotent Python ETL & AI integration** — data-quality reporting, ingestion provenance and AI enrichment with a deterministic local fallback
-- **Performance & reliability** — response caching, per-IP rate limiting, configurable connection pooling
-- **k6 load tests in CI** — 25 virtual users, 17,219 requests, p95 1.44 ms, 0% errors; the first run found and fixed a real query bug
-- **Delivery** — Docker Compose, GitHub Actions CI, secret scanning
+Measured with 1,000 simulated events: dashboard from 4,503 SQL queries and 657 ms to 10 queries and 6 ms. 26 tests, CI green including Docker, [release v0.4.1](https://github.com/fernandurgt/eventpilot/releases/tag/v0.4.1).
+
+### [MusicDesk](https://github.com/fernandurgt/musicdesk) — Python, FastAPI, SQLAlchemy, PostgreSQL
+
+A music teacher's desk: students, timetable, attendance, makeup credits and monthly charges. Idempotent charge creation and payments, transactional outbox, Prometheus metrics, JSON logs and a documented scaling path by triggers rather than premature infrastructure.
+
+Measured locally: charges endpoint from 485.81 ms to 66.49 ms, finance summary from 64.27 ms to 4.26 ms. 24 tests, CI green including Docker, [release v0.4.1](https://github.com/fernandurgt/musicdesk/releases/tag/v0.4.1).
 
 ---
 
-## Professional focus
+## How I work
 
-| Area | Focus |
-|---|---|
-| **Backend architecture** | Java 21, Spring Boot, modular design, REST APIs |
-| **Data** | PostgreSQL, relational modeling, SQL, transaction management |
-| **Correctness** | Idempotency, concurrency, data integrity, domain modeling |
-| **Security** | API security, object-level authorization, validation |
-| **Quality** | Automated testing, CI, documented engineering decisions |
-| **Performance** | Caching, load testing, profiling, observability |
-| **Python & AI integration** | ETL pipelines, data enrichment, LLM API integration with deterministic fallbacks |
+- **Correctness first.** Money and state changes are transactional, idempotent and auditable; retries must never duplicate an effect.
+- **Measure before optimising.** Benchmarks, query counts and load tests decide where the bottleneck is; numbers in these repositories are reproducible and labelled with their conditions.
+- **Scale by triggers.** Observability, readiness, outbox and connection pooling now; queues, cache and Kubernetes only when a measured bottleneck justifies the cost.
+- **Honest limits.** Simulated data is labelled simulated. Each README states what the project does not do yet.
 
-## Core technologies
+## Core stack
 
-**Backend Engineering** — Java · Spring Boot · REST APIs
-**Databases** — PostgreSQL · SQL · Relational Data Modeling
-**Software Engineering** — Domain Modeling · Modular Architecture · Transaction Management · Automated Testing · API Security
-**Performance and Reliability** — Caching · Rate Limiting · Load Testing · Idempotency · Concurrency
-**Python & AI Integration** — ETL Pipelines · Data Quality · AI Enrichment · LLM APIs
-
-*Currently learning / planned:* deeper observability (metrics and tracing), performance profiling under sustained load, transactional outbox patterns.
+**Backend** — Java 21 · Spring Boot · REST APIs · FastAPI · SQLAlchemy
+**Data** — PostgreSQL · SQL · Flyway · Python ETL · Polars · DuckDB
+**Quality** — JUnit · pytest · GitHub Actions CI · Docker · Prometheus
+**Security** — OIDC/JWT · Argon2id · object-level authorization · rate limiting
 
 ---
 
-## Current direction
-
-Building **Nexo Finance** as the next step: a transactional backend where correctness under concurrency, ledger integrity and authorization are the core engineering problems — applying the testing, CI and performance practices already demonstrated in the housing platform.
-
 <div align="center">
 
-**Engineering maturity is measured by decisions you can defend.**
-
-[LinkedIn](https://www.linkedin.com/in/fernando-silva-83b155a4/) · [GitHub](https://github.com/fernandurgt) · [Live demo](https://fernandurgt.github.io/barcelona-housing-intelligence/)
+Portuguese native · Spanish fluent · English intermediate · Catalan in progress
 
 </div>
